@@ -33,7 +33,7 @@ This is how to URL from MongoDB is to be used in the NodeJS+Express application.
 ### 9. Next, we come onto the part of deploying this NodeJs+Express application onto Heroku.
 ### Using the command heroku login, we login to Heroku from the Webstorm Terminal. After which we have to create an application using the command heroku create <name of applicstion>. Here it is named new-heroku-mongo-connection.
 
-![Screen Shot 2021-03-12 at 10 37 58 AM](https://user-images.githubusercontent.com/65356966/110985013-b98ab700-8320-11eb-885a-5a1b34015ef0.png)
+![Screen Shot 2021-03-12 at 11 00 08 AM](https://user-images.githubusercontent.com/65356966/110986304-59951000-8322-11eb-88e0-781dd5153f55.png)
 
 ### 10. Moving onto the Heroku website, we can see that the application has been created.
 ![Screen Shot 2021-03-12 at 10 51 07 AM](https://user-images.githubusercontent.com/65356966/110985151-edfe7300-8320-11eb-8f77-d158b9a86344.png)
